@@ -1,0 +1,3 @@
+This very basic project is just about trying to get to grips with Project BI. I started with a superstore company mock dataest from Kaggle and have tried to make a Sales Report.
+I started with this: <img width="2554" height="902" alt="image" src="https://github.com/user-attachments/assets/cd42537b-beb4-4fcb-80ce-dabc27bb052a" /> Dataset and managed to turn it into this:
+<img width="2544" height="1273" alt="image" src="https://github.com/user-attachments/assets/d4cf4d3c-f795-4a9e-ad8a-9f8817cb4f7c" /> Which includeds a lot of KPI measures calulated in Power BI and also inludes a working date slider and the top and bottom region. 
